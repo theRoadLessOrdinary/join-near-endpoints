@@ -2,6 +2,8 @@
 
 An Inkscape extension that joins the loose ends inside a path when they sit close together, so broken pieces become one continuous line.
 
+![Join Near Endpoints demo](docs/demo.gif)
+
 Menu: **Extensions > Map's Edge Tools > General > Paths > Join Near Endpoints** (extension ID `maps_edge.join_near_endpoints`).
 
 ## Using it
